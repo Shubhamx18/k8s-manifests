@@ -1,0 +1,9 @@
+{
+  "apiVersion": "v1",
+  "kind": "List",
+  "items": [
+    {"apiVersion":"apps/v1","kind":"Deployment","metadata":{"name":"frontend","namespace":"demo","generation":2},"spec":{"replicas":2},"status":{"observedGeneration":2,"readyReplicas":2,"availableReplicas":2}},
+    {"apiVersion":"apps/v1","kind":"Deployment","metadata":{"name":"api","namespace":"demo","generation":3},"spec":{"replicas":3},"status":{"observedGeneration":3,"readyReplicas":1,"availableReplicas":1}},
+    {"apiVersion":"apps/v1","kind":"Deployment","metadata":{"name":"worker","namespace":"demo","generation":4},"spec":{"replicas":1},"status":{"observedGeneration":3,"readyReplicas":1,"availableReplicas":1}}
+  ]
+}
